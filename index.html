@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'sha256-bM9zdYbtqkP2GjRN7jNnIoHc6Myfb5xVwbHNcAbJ2G8='; script-src 'sha256-AhpxRrWR6xuG+YpF5OVaA9/G6L+ZJIyuwpf7tBynRuw='; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>写真と学び｜Japanese Time Keeper・Canva学習教材・フォトデザイン</title>
+<meta name="description" content="日の出と日の入りで時を刻む十二支不定時法時計「Japanese Time Keeper」、平行移動や天体の3Dシミュレーション、都道府県パズルと淡い色の風景写真を紹介します。">
+<link rel="icon" href="bird.svg"><style>*{box-sizing:border-box}body{margin:auto;background:#fcfaf5;color:#323e39;font:15px/1.8 sans-serif}header,main,footer{width:min(1120px,89%);margin:auto}header,nav,.brand,.row,aside,footer{display:flex;align-items:center;justify-content:space-between}header{height:92px;border-bottom:1px solid #dedfd5}a,button{color:inherit;text-decoration:none;cursor:pointer}button{border:0;background:none;font:inherit;padding:0}.brand{font:bold 25px Georgia;gap:9px}.brand img{width:56px}nav{gap:36px;font-size:14px}nav a:hover,footer a:hover{color:#b55038}
+.hero{display:grid;grid-template-columns:45% 55%;align-items:center;padding:64px 0 74px}small{font:bold 12px Arial;letter-spacing:.2em;color:#ad533d}small:before{content:"";display:inline-block;width:32px;height:1px;background:currentColor;vertical-align:middle;margin-right:14px}
+.stack{position:relative;aspect-ratio:1.57}.print{position:absolute;width:78%;left:4%;top:4%;background:white;padding:2.1% 2.1% 6%;box-shadow:0 8px 24px #402e1921;transform:rotate(-6deg)}.print img{width:100%;display:block;aspect-ratio:1.47;object-fit:cover}.second{width:43%;top:41%;left:56%;transform:rotate(9deg);padding-bottom:5%}.second img{aspect-ratio:1.18}.print:before{content:"";position:absolute;top:-3%;left:36%;width:28%;height:9%;background:#e5d4aebf;transform:rotate(3deg)}.second:before{background:#e7b6a5bd;transform:rotate(-14deg)}.mascot{position:absolute;bottom:-3%;left:34%;width:20%;transform:rotate(-7deg)}
+nav a{font:18px Georgia;padding:12px 0;animation:float 4s ease-in-out infinite alternate}
+nav a:nth-child(2){animation-delay:-3s}nav a:last-child{animation-delay:-6s}
+@keyframes float{to{transform:translateY(-6px)}}
+@keyframes open{from{opacity:.35;transform:scale(.96)}}
+nav:hover a,nav:focus-within a{animation-play-state:paused}
+.print img,.photo img{filter:saturate(.62) contrast(.86) brightness(1.09)}
+.menu,.cards,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.menu a,article,.clock{border-radius:18px;background:#e2ede7;padding:28px;transition:transform .5s}
+.menu a:nth-child(2),article:nth-child(2){background:#f6e8d6}
+.menu a:last-child,article:last-child{background:#f5e4e4}
+.menu a:hover,.photo:hover{transform:translateY(-5px)}
+.menu h2{font-size:clamp(17px,1.7vw,24px);margin:12px 0}
+.pill{display:inline-block;padding:11px 24px;border-radius:40px;background:#36564b;color:white;margin-top:12px}
+.pill:hover{background:#223c34}
+section{display:none;text-align:center;padding-top:48px;scroll-margin-top:110px}
+section:target{display:block;animation:open .7s ease-out}
+main:has(section:target) .home{display:none}
+section h2{font-size:clamp(20px,4.7vw,46px);margin-top:8px}
+.cards,.gallery{margin-top:36px}
+article{display:flex;align-items:center;flex-direction:column}article h3{margin:14px 0 0;font-size:20px;line-height:1.5}
+article img{margin-top:auto;border-radius:6px}article p{margin-bottom:24px}
+.clock{max-width:570px;margin:36px auto}
+output{display:block;font:clamp(56px,11vw,100px) Georgia}
+#reset{margin-left:16px}
+.gallery{grid-template-columns:1fr 1fr;gap:36px}
+.photo{background:white;padding:14px 14px 22px;box-shadow:0 8px 24px #402e1912;transition:.5s}
+.photo img{display:block;width:100%;aspect-ratio:1.55;object-fit:cover;margin-bottom:14px}
+dialog{border:none;background:#fcfaf5;text-align:right;border-radius:10px}
+dialog img{display:block;max-width:85vw;max-height:78vh;margin-top:10px}
+dialog::backdrop{background:#162523cf}
+footer{margin-top:56px;border-top:1px solid #ddd;padding:24px 0;font-size:13px}
+@media(max-width:950px){.menu a,article{padding:16px}.menu,.cards{gap:10px}}
+@media(max-width:800px){
+header{flex-direction:column;height:auto;padding:12px 0}nav{gap:20px}nav a{font-size:16px}
+.hero{display:block;padding:36px 0}h1{font-size:9vw}p{font-size:14px}
+.stack{margin:42px auto 12px;width:96%}
+.menu,.cards,.gallery{grid-template-columns:1fr;gap:20px}
+.menu a,article{padding:24px}.menu h2{font-size:20px}
+section{padding-top:28px;scroll-margin-top:145px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.brand img{background:#ffdf58;border-radius:50%;width:50px;height:50px;padding:4px}.banner{width:100%;height:auto;display:block;margin-top:22px;border-radius:16px}h1{text-align:center;font-size:clamp(19px,3vw,36px);margin:26px 0}body{background:#fffbf3;color:#24344c}.menu a:first-child{background:#fff0bf}.menu a:nth-child(2){background:#e4eee9}
+</style></head>
+<body><header><a class="brand" href="#"><img src="bird.svg" width="56" height="48" alt="シマエナガ">写真と学び</a>
+<nav><a href="#timer">Timekeeper</a><a href="#canva">Canva</a><a href="#photos">Photo Design</a></nav></header>
+<main>
+<div class="home"><img class="banner" src="banner.webp" width="2172" height="724" alt="木漏れ日の中、本とピアノのそばにいるシマエナガ"><h1>写真と、学びのものづくり。</h1><div class="menu"><a href="#timer"><small>01　/　CLOCK</small><h2>Japanese Time Keeper</h2>十二支不定時法時計　 ↗</a>
+<a href="#canva"><small>02　/　CANVA</small><h2>Canva 学習アプリ</h2>算数・理科・社会の3作品　 ↗</a>
+<a href="#photos"><small>03　/　PHOTOGRAPHY</small><h2>フォトデザイン</h2>淡い色で見る四季の風景　 ↗</a></div></div>
+<section id="timer"><small>01　/　CLOCK</small><h2>Japanese Time Keeper</h2>
+<div class="clock"><h3>十二支不定時法時計</h3><p>日付と場所を選ぶと、季節によって変わる「一刻」の長さを体験できます。</p><p>日の出を卯、日の入りを酉として、昼と夜をそれぞれ6等分します。夏至と冬至で、昼の一刻を比べてみてください。</p><a class="pill" href="https://totokekko1.github.io/JapaneseTimeKeeper/?v=2" target="_blank" rel="noopener noreferrer">時計を開く　↗</a><p><img src="clock.png" width="148" height="148" alt="Japanese Time KeeperのQRコード"></p></div></section>
+<section id="canva"><small>02　/　CANVA</small><h2>Canva 学習アプリ</h2>
+<p>ボタンで教材を開くか、スマートフォンでQRコードを読み取ってください。</p>
+<div class="cards"><article><small>01　算数・数学</small><h3>平行移動シミュレーター</h3><p>方眼紙の上で、図形がどの方向に何マス動くか確かめよう。</p><img width="164" height="164" src="qr0.png" alt="平行移動シミュレーターのQRコード"><a class="pill" href="https://dolphin-rn6j9h.my.canva.site/" rel="noopener noreferrer" target="_blank">Canvaで開く　↗</a></article><article><small>02　理科</small><h3>太陽・地球・月の3Dシミュレーション</h3><p>視点を変えて、太陽と地球、月の位置関係を立体で見てみよう。</p><img width="164" height="164" src="qr1.png" alt="太陽・地球・月の3DシミュレーションのQRコード"><a class="pill" href="https://dolphin-rn6j9h.my.canva.site/3d" rel="noopener noreferrer" target="_blank">Canvaで開く　↗</a></article><article><small>03　社会</small><h3>日本の都道府県パズル</h3><p>パズルを楽しみながら、都道府県の形と位置を覚えよう。</p><img width="164" height="164" src="qr2.png" alt="日本の都道府県パズルのQRコード"><a class="pill" href="https://dolphin-rn6j9h.my.canva.site/dahdul2jrn4" rel="noopener noreferrer" target="_blank">Canvaで開く　↗</a></article></div></section>
+<section id="photos"><small>03　/　PHOTOGRAPHY</small><h2>フォトデザイン</h2>
+<p>桜の薄紅、湖の青、雪の白。写真を選ぶと大きく表示できます。</p>
+<div class="gallery"><button class="photo"><img loading="lazy" src="1522383225653-ed111181a951.jpg" alt="春の便り">春の便り　＋</button><button class="photo"><img loading="lazy" src="1470770841072-f978cf4d019e.jpg" alt="湖畔の朝">湖畔の朝　＋</button><button class="photo"><img loading="lazy" src="1477601263568-180e2c6d046e.jpg" alt="雪の並木道">雪の並木道　＋</button><button class="photo"><img loading="lazy" src="1490806843957-31f4c9a91c65.jpg" alt="桜越しの富士山">桜越しの富士山　＋</button></div><p>サンプル写真提供　Unsplash</p></section>
+</main><footer>© 写真と学び<a href="#">←　トップへ</a></footer>
+<dialog aria-label="写真の拡大表示"><button>閉じる ×</button><img alt=""></dialog>
+<script>const select=s=>document.querySelector(s)
+const dialog=select('dialog')
+for(const button of document.querySelectorAll('.photo')){
+ button.onclick=()=>{
+ const img=select('dialog img')
+ img.src=button.firstChild.src
+ img.alt=button.firstChild.alt
+ dialog.showModal()
+ }
+}
+select('dialog button').onclick=()=>dialog.close()
+window.onhashchange=()=>{dialog.close();window.scrollTo(0,0)}
+</script></body></html>
